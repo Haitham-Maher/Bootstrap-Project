@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.link-trips:hover,
+.link-trips:focus {
+    background: transparent;
+}
+
+
+.all-icon {
+    position: fixed;
+    z-index: 80;
+    right: 0;
+    padding-right: 30px;
+    font-size: 50px;
+    top: 190px;
+
+    i {
+        display: block;
+        margin-bottom: 20px;
+        color: #004a5f;
+        cursor: pointer;
+        transition: .2s;
+        margin-left: -1px;
+
+        &:hover {
+
+            margin-left: -7px;
+        }
+    }
+}
+
+
+.main-slide {
+    max-height: 100vh;
+
+    /* overflow: hidden; */
+    img {
+        height: 90vh;
+        object-fit: cover;
+        /* margin-bottom: 50px; */
+    }
+}
+
+.content-slide {
+    background: #70d7f181;
+}
+
+.jumbotron {
+    background: #00b5e75b;
+}
+
+
+.header-soluation {
+    background: #006d8b;
+}
+
+.div-fixed {
+    position: relative;
+}
+
+.img-fixed {
+    position: fixed;
+    /* top: 0%; */
+    /* z-index: 500; */
+    width: 100%;
+}
+
+.card-hover {
+    position: relative;
+
+    &::before {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 0;
+        background: #003c8091;
+        top: 0;
+        left: 0;
+        transition: 1s;
+        border-radius: 5px;
+        z-index: 5;
+        opacity: .3;
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 0;
+        background: #003c8091;
+        transition: 1s;
+        border-radius: 5px;
+        bottom: 0;
+        right: 0;
+        z-index: 5;
+        opacity: .3;
+    }
+
+    &:hover {
+
+        &::before {
+            width: 100%;
+            height: 100%;
+            top: 0%;
+            left: 0%;
+        }
+
+        &::after {
+            width: 100%;
+            height: 100%;
+            bottom: 0%;
+            right: 0%;
+        }
+    }
+}
+
+.podcast-card {
+    overflow: hidden;
+    border-radius: 1rem;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+/* صندوق الصورة مع overflow لإخفاء الأجزاء الزائدة بعد الميل */
+.angled-image-container {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+}
+
+/* نزح الصورة أكثر من عرض الحاوية بحيث تغطي الفراغات */
+.angled-image {
+    /* position: absolute; */
+    /* top: 0; */
+    width: 120%;
+    height: 100%;
+    object-fit: cover;
+    transform: skewX(-10deg);
+    transform-origin: top left;
+}
+
+.main-slide .content-slide {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 1rem;
+}
+
+
+/* تعويض الميل على محتوى الصورة إذا أردت إبقاءها أفقية داخل العنصر المائل */
+.angled-image img {
+    transform: skewX(10deg);
+}
+
+.title-sec-popular {
+    background: #00b5e78c;
+    width: 99%;
+}
+
+.card-title-team {
+    transition: .5s;
+}
+
+.card-team {
+    transition: .5s;
+
+    &:hover {
+        transform: scale(.9);
+
+        .card-title-team {
+            margin-top: 20px;
+            transition: .5s;
+        }
+    }
+}
+
+
+
+.angled-image {
+    clip-path: polygon(0 0, 90% 0, 100% 100%, 0% 100%);
+    height: 100%;
+    object-fit: cover;
+}
+
+.podcast-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.play-btn {
+    background-color: #e57373;
+    color: white;
+    border: none;
+}
+
+.play-btn:disabled {
+    opacity: 0.6;
+}
+
+
+
+
+
+.join-title {
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.8rem;
+    background: linear-gradient(to right, #7f00ff, #e100ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 2rem;
+}
+
+.social-card {
+    background-color: #fff;
+    border: none;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.social-card:hover {
+    transform: scale(1.05);
+}
+
+.icon-button {
+    width: 60px;
+    height: 60px;
+    background-color: #000;
+    border-radius: 15px;
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+.icon-button i {
+    font-size: 30px;
+    color: white;
+}
+
+.social-label {
+    color: #00bcd4;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.social-link {
+    color: #03a9f4;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    text-decoration: underline;
+}
+
+
+.img-card {
+    img {
+        height: 300px;
+        object-fit: cover;
+    }
+}
+
+
+.fixed-img {
+    height: 40vh;
+    overflow: hidden;
+    width: 100%;
+    background: url(../images/img-EG/b63d5ec1-29d6-439c-bdf2-dc18bac72e94.jpeg) fixed;
+    background-size: cover;
+}
+
+.fixed-img-2 {
+    background: url(../images/img-EG/69af1daa-caa9-43b2-ad69-c30965a1d9a7.jpeg) fixed;
+    background-size: cover;
+}
+
+
+.title-fixed-img {
+    background: linear-gradient(to right, #7f00ff, #e100ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+
+
+
+
+.footer {
+    background-color: #00CFFF;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer-logo {
+    width: 80px;
+    height: 80px;
+    background-color: white;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px #fff;
+}
+
+.footer-logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.footer h5 {
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.footer p,
+.footer a {
+    color: white;
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #ffb3ff;
+    font-weight: bold;
+    font-size: 14px;
+}
